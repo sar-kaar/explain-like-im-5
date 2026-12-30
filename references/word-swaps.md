@@ -45,6 +45,16 @@ Use this list when a buzzword can be replaced without losing meaning. The "Use i
 | sufficient | enough | |
 | in the near future | soon | Say when, if the source says when |
 | a number of | some, several | Say how many if the source does |
+| stakeholder alignment | agreement among the people affected | Name the people and what they agreed to |
+| north star | main long-term goal | Keep "north star metric" when it names one agreed measure, and say what it measures |
+| dogfooding | using our own product before customers do | |
+| timebox (verb) | set a fixed time limit for | Say the limit. When the time is up, the work stops even if it is not finished |
+| spike | short experiment to answer a question | Say which question. Keep "spike" when it is the ticket type; a traffic spike is a sudden rise |
+| definition of done | checklist a task must meet to count as finished | Keep it when it means the team's agreed list, and link the list |
+| postmortem | review of what went wrong and what to change | Keep it when it is the name of the document or meeting |
+| tech debt | shortcuts in the code that make later changes harder | Say which shortcut and what it slows down |
+| velocity | amount of work the team finishes per sprint | Keep it for the measured number. It is not a measure of speed or value |
+| regression | something that worked before and is now broken | Keep it in bug reports and test names. In statistics it means something else |
 
 ## Terms to keep and explain
 
